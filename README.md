@@ -1,24 +1,3 @@
-<<<<<<< HEAD
-# chat-app
-
-## Lagnare software
-- Node.js 20 kiva navin
-- MongoDB Community Server (local, chalu asava) kiva MongoDB Atlas
-
-## Run kase karayche (ya folder madhe terminal ughda)
-    npm run install-all
-
-    npm run dev
-Browser: http://localhost:5174
-
-Atlas vapraycha asel tar server/.env madhla MONGO_URI badla.
-server/.env madhla JWT_SECRET badlun swatacha lamb random text taka.
-
-Test: don browser tabs ughda ani don vegle users register kara.
-
-## Features
-JWT + bcrypt login, one-to-one ani group chat, online status, typing indicator, seen status, MongoDB madhe history (shevatche 100 messages).
-=======
 # Chat App – Real-Time Messaging Application
 
 A full-stack real-time messaging application built using the MERN stack. Chat App enables users to communicate through one-to-one conversations and group chats with real-time messaging, online presence, typing indicators, and message read receipts.
@@ -29,22 +8,21 @@ A full-stack real-time messaging application built using the MERN stack. Chat Ap
 - **Backend:** Node.js, Express.js
 - **Database:** MongoDB
 - **Authentication:** JWT (JSON Web Tokens)
-- **Password Encryption:** BCrypt
+- **Password Encryption:** bcrypt
 - **Real-Time Communication:** Socket.IO
 - **Frontend Build Tool:** Vite
 - **Package Manager:** npm
 
 ## Key Features
 
-### Authentication and Security
-- User Registration
-- Secure User Login
+### 1. Authentication and Security
+- User Registration and Login
 - JWT-Based Authentication
-- Password Hashing using BCrypt
+- Secure Password Hashing using bcrypt
 - Protected API Endpoints
-- Secure Session Token Validation
+- Token-Based Session Validation
 
-### Real-Time Messaging
+### 2. Real-Time Messaging
 - One-to-One Private Chat
 - Group Chat Functionality
 - Instant Message Delivery
@@ -52,20 +30,20 @@ A full-stack real-time messaging application built using the MERN stack. Chat Ap
 - Message History Retrieval
 - Latest 100 Messages per Conversation
 
-### Real-Time User Interaction
+### 3. Real-Time User Interaction
 - Online and Offline User Status
 - Real-Time Typing Indicators
 - Message Seen Status
 - Multiple User Conversations
-- Real-Time Chat Updates
+- Live Chat Updates
 
-### Database Management
+### 4. Database Management
 - MongoDB Integration using Mongoose
 - User Management
 - Chat and Group Management
 - Message Storage
 - Read Receipt Tracking
-- Database Persistence
+- Persistent Database Storage
 
 ## Prerequisites
 
@@ -80,11 +58,11 @@ Make sure the following software is installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY_NAME.git
-cd YOUR_REPOSITORY_NAME
+git clone https://github.com/ushirkrushna70/mern-realtime-chat-app.git
+cd mern-realtime-chat-app
 ```
 
-### 2. Install Project Dependencies
+### 2. Install Dependencies
 
 Open the terminal in the project root directory and execute:
 
@@ -107,15 +85,13 @@ JWT_SECRET=your_long_random_secret
 ```
 
 **MongoDB Configuration:**
-
-- For local development, make sure MongoDB Community Server is running.
+- For local development, ensure MongoDB Community Server is running.
 - For cloud database hosting, configure your MongoDB Atlas connection string in `MONGO_URI`.
 
 **JWT Configuration:**
-
-Generate a strong, long, random secret and assign it to `JWT_SECRET`.
-
-Never expose your environment variables or database credentials publicly.
+- Generate a strong, long, random secret.
+- Assign it to `JWT_SECRET`.
+- Never expose environment variables or database credentials publicly.
 
 ### 4. Start the Application
 
@@ -125,17 +101,15 @@ From the project root directory, run:
 npm run dev
 ```
 
-This command starts both the backend server and frontend development server concurrently.
+This command starts both the backend and frontend development servers concurrently.
 
 ### 5. Open the Application
 
 Open your browser and navigate to:
 
-http://localhost:5174
+**Frontend:** http://localhost:5174
 
-The backend API runs at:
-
-http://localhost:5001
+**Backend API:** http://localhost:5001
 
 ## Testing the Application
 
@@ -154,7 +128,7 @@ Follow these steps to test real-time messaging:
 
 ## API Functionality
 
-The backend provides API endpoints for:
+The backend provides API functionality for:
 
 - User Registration
 - User Authentication
@@ -167,15 +141,15 @@ The backend provides API endpoints for:
 
 ## Real-Time Communication
 
-Socket.IO is used to provide real-time communication between connected users.
+Socket.IO powers the application's real-time communication system.
 
 The application supports:
 
-- Instant message broadcasting
-- Real-time online presence updates
-- Typing event notifications
-- Message read receipt updates
-- Group conversation communication
+- Instant Message Broadcasting
+- Real-Time Online Presence Updates
+- Typing Event Notifications
+- Message Read Receipt Updates
+- Group Conversation Communication
 
 ## Security Best Practices
 
@@ -187,7 +161,7 @@ Before deploying the application:
 4. Use HTTPS in production.
 5. Configure appropriate CORS settings.
 6. Protect all sensitive API endpoints.
-7. Use secure production environment variables.
+7. Configure production environment variables securely.
 
 ## Project Structure
 
@@ -254,4 +228,3 @@ npm run build
 ## License
 
 This project is developed for educational, learning, and portfolio purposes.
->>>>>>> bcb377c3d4ed99886afdf80f831927df5d34245c
